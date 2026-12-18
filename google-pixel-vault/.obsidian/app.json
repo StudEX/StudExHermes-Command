@@ -1,0 +1,12 @@
+{
+  "baseFontSize": 16,
+  "cssTheme": "obsidian",
+  "theme": "dark",
+  "accentColor": "#C9A84C",
+  "pdfExportSettings": {
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 130
+  }
+}
